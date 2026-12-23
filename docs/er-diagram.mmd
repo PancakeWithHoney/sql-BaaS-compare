@@ -1,0 +1,15 @@
+erDiagram
+ USERS ||--o| STUDENTS : профиль
+ USERS ||--o| TEACHERS : профиль
+ TEACHERS ||--o{ COURSES : ведёт
+ COURSES ||--o{ MODULES : содержит
+ MODULES ||--o{ LESSONS : содержит
+ STUDENTS ||--o{ ENROLLMENTS : записывается
+ COURSES ||--o{ ENROLLMENTS : имеет
+ LESSONS ||--o{ ASSIGNMENTS : содержит
+ ASSIGNMENTS ||--o{ SUBMISSIONS : получает
+ STUDENTS ||--o{ SUBMISSIONS : отправляет
+ SUBMISSIONS ||--o{ REVIEWS : проверяется
+ TEACHERS ||--o{ REVIEWS : пишет
+ STUDENTS ||--o{ LESSON_PROGRESS : имеет
+ LESSONS ||--o{ LESSON_PROGRESS : отслеживается
